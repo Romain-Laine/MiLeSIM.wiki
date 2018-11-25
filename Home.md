@@ -1,5 +1,6 @@
 Welcome to the MiLeSIM wiki!
 This wiki describes the content of the MiLeSIM package.
+**Requirements**: To run this package, it is necessary to have the machine learning and the neural network toolboxes with AlexNet, as part of MATLAB 2017b.
 
 The MiLeSIM package contains MATLAB m-files to perform:
 1. automated extraction of particles from a fluorescence image (Otsu thresholding followed by active contour) (**ExtractObjects_fromImage_BATCH.m**)
